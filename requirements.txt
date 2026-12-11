@@ -1,0 +1,5 @@
+# 需要 Python >= 3.11（pipecat 1.18 的硬性要求）
+pipecat-ai[openai,silero,local]>=1.18.0,<2.0.0
+pyaudio>=0.2.14
+python-dotenv>=1.0.1
+loguru>=0.7.2

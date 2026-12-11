@@ -1,0 +1,15 @@
+# 含 API Key，禁止提交
+.env
+.env.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# 系统 / 编辑器
+.DS_Store
+.idea/
+.vscode/
